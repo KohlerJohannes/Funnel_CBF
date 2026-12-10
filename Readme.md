@@ -18,4 +18,4 @@ This repository contains the MATLAB code that accompanies the paper
 - `main.m` runs simulations and specifies hyperparameters. In addition to the proposed controller, a standard funnel controller and prescribed performance controller are simulated.
 - `analyze_results.m` generates plots and extracts quantitative metrics
  
-![Initial and final configuration of robot](kinova_gen3_trim.png)
+![Initial and final configuration of robot](plots/kinova_gen3_trim.png)
