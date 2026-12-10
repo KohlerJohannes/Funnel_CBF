@@ -1,4 +1,4 @@
-# A model-free approach to control barrier functions for high-systems
+# A model-free approach to control barrier functions for higher-order systems
 
 ## Description
 
